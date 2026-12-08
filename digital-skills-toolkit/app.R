@@ -341,8 +341,8 @@ ui <- navbarPage(
           " led by the ",
           tags$strong("University of Cape Town's School of Public Health"), "."
         ),
-        # Update href below with the actual report URL when available
-        tags$a(href = "#", target = "_blank",
+        tags$a(href = "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099111626105537536",
+          target = "_blank", rel = "noopener",
           style = "display:inline-block; background:#e8a800; color:#0d3b5e;
                    font-weight:700; padding:9px 22px; border-radius:4px;
                    text-decoration:none; font-size:0.88em; letter-spacing:0.01em;",
@@ -411,7 +411,7 @@ ui <- navbarPage(
                          style = "color:#e8a800; font-size:0.85em;")
                 ),
                 tags$h4(style = "font-weight:600; color:#0d3b5e; margin:0;",
-                        "Access implementation guide")
+                        "Access implementation resources")
               ),
               tags$p(style = "color:#555; line-height:1.65;",
                 "Get practical guidance on cognitive testing, sampling, survey implementation,
